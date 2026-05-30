@@ -1,0 +1,18 @@
+network_config = """
+# Configuração de rede interna - Setor de Pesquisa
+
+interface: Ethernet0
+ip_address: 192.168.15.100
+subnet_mask: 255.255.255.192
+gateway: 192.168.15.126
+dns: 8.8.8.8
+
+# Observação: Faixa reservada para uso interno.
+"""
+
+# Salvar em um arquivo chamado configs.txt
+file_path_configs = '/mnt/data/configs.txt'
+with open(file_path_configs, 'w') as f:
+    f.write(network_config)
+
+file_path_configs

@@ -1,0 +1,102 @@
+Chain INPUT (policy DROP)
+target     prot opt source               destination
+DROP       tcp  --  203.0.113.0/24       0.0.0.0/0            tcp dpt:51358
+REJECT     udp  --  192.168.0.0/16       0.0.0.0/0            udp dpt:27925
+ACCEPT     all  --  1.1.1.1/32           0.0.0.0/0
+REJECT     udp  --  203.0.113.0/24       0.0.0.0/0            udp dpt:31781
+DROP       all  --  1.1.1.1/32           0.0.0.0/0
+ACCEPT     icmp --  198.51.100.0/24      0.0.0.0/0
+REJECT     tcp  --  192.168.0.0/16       0.0.0.0/0            tcp dpt:41640
+ACCEPT     udp  --  10.0.0.0/8           0.0.0.0/0            udp dpt:52327
+REJECT     icmp --  0.0.0.0/0            0.0.0.0/0
+REJECT     tcp  --  10.0.0.0/8           0.0.0.0/0            tcp dpt:56891
+ACCEPT     all  --  0.0.0.0/0            0.0.0.0/0
+DROP       udp  --  8.8.8.8/32           0.0.0.0/0            udp dpt:7176
+REJECT     udp  --  1.1.1.1/32           0.0.0.0/0            udp dpt:19025
+ACCEPT     udp  --  172.16.0.0/12        0.0.0.0/0            udp dpt:16726
+REJECT     udp  --  8.8.8.8/32           0.0.0.0/0            udp dpt:42481
+REJECT     icmp --  198.51.100.0/24      0.0.0.0/0
+REJECT     icmp --  198.51.100.0/24      0.0.0.0/0
+DROP       tcp  --  0.0.0.0/0            0.0.0.0/0            tcp dpt:20448
+DROP       icmp --  203.0.113.0/24       0.0.0.0/0
+ACCEPT     icmp --  10.0.0.0/8           0.0.0.0/0
+DROP       udp  --  203.0.113.0/24       0.0.0.0/0            udp dpt:53546
+ACCEPT     udp  --  0.0.0.0/0            0.0.0.0/0            udp dpt:26039
+ACCEPT     tcp  --  172.16.0.0/12        0.0.0.0/0            tcp dpt:29208
+REJECT     all  --  192.168.0.0/16       0.0.0.0/0
+REJECT     all  --  192.168.0.0/16       0.0.0.0/0
+REJECT     tcp  --  203.0.113.0/24       0.0.0.0/0            tcp dpt:44231
+REJECT     icmp --  203.0.113.0/24       0.0.0.0/0
+ACCEPT     icmp --  172.16.0.0/12        0.0.0.0/0
+ACCEPT     tcp  --  8.8.8.8/32           0.0.0.0/0            tcp dpt:4636
+ACCEPT     icmp --  8.8.8.8/32           0.0.0.0/0
+REJECT     udp  --  203.0.113.0/24       0.0.0.0/0            udp dpt:37024
+DROP       udp  --  0.0.0.0/0            0.0.0.0/0            udp dpt:36748
+ACCEPT     udp  --  198.51.100.0/24      0.0.0.0/0            udp dpt:11241
+REJECT     tcp  --  203.0.113.0/24       0.0.0.0/0            tcp dpt:13134
+DROP       tcp  --  192.168.0.0/16       0.0.0.0/0            tcp dpt:37578
+REJECT     all  --  192.168.0.0/16       0.0.0.0/0
+DROP       tcp  --  203.0.113.0/24       0.0.0.0/0            tcp dpt:19404
+REJECT     all  --  0.0.0.0/0            0.0.0.0/0
+DROP       all  --  8.8.8.8/32           0.0.0.0/0
+ACCEPT     udp  --  192.168.0.0/16       0.0.0.0/0            udp dpt:56200
+DROP       udp  --  1.1.1.1/32           0.0.0.0/0            udp dpt:28131
+ACCEPT     icmp --  10.0.0.0/8           0.0.0.0/0
+DROP       icmp --  198.51.100.0/24      0.0.0.0/0
+REJECT     udp  --  10.0.0.0/8           0.0.0.0/0            udp dpt:47545
+ACCEPT     tcp  --  172.16.0.0/12        0.0.0.0/0            tcp dpt:11122
+ACCEPT     udp  --  8.8.8.8/32           0.0.0.0/0            udp dpt:49750
+DROP       icmp --  1.1.1.1/32           0.0.0.0/0
+DROP       icmp --  10.0.0.0/8           0.0.0.0/0
+DROP       udp  --  198.51.100.0/24      0.0.0.0/0            udp dpt:8871
+REJECT     tcp  --  1.1.1.1/32           0.0.0.0/0            tcp dpt:2565
+DROP       tcp  --  203.0.113.0/24       0.0.0.0/0            tcp dpt:56766
+ACCEPT     udp  --  1.1.1.1/32           0.0.0.0/0            udp dpt:7517
+REJECT     all  --  10.0.0.0/8           0.0.0.0/0
+REJECT     udp  --  10.0.0.0/8           0.0.0.0/0            udp dpt:62407
+DROP       icmp --  8.8.8.8/32           0.0.0.0/0
+REJECT     tcp  --  198.51.100.0/24      0.0.0.0/0            tcp dpt:58771
+DROP       tcp  --  0.0.0.0/0            0.0.0.0/0            tcp dpt:54249
+DROP       tcp  --  0.0.0.0/0            0.0.0.0/0            tcp dpt:6009
+DROP       tcp  --  0.0.0.0/0            0.0.0.0/0            tcp dpt:12316
+ACCEPT     all  --  172.16.0.0/12        0.0.0.0/0
+ACCEPT     all  --  172.16.0.0/12        0.0.0.0/0
+REJECT     udp  --  172.16.0.0/12        0.0.0.0/0            udp dpt:48760
+ACCEPT     all  --  203.0.113.0/24       0.0.0.0/0
+REJECT     icmp --  8.8.8.8/32           0.0.0.0/0
+REJECT     all  --  1.1.1.1/32           0.0.0.0/0
+ACCEPT     udp  --  1.1.1.1/32           0.0.0.0/0            udp dpt:2597
+ACCEPT     tcp  --  8.8.8.8/32           0.0.0.0/0            tcp dpt:47611
+REJECT     icmp --  198.51.100.0/24      0.0.0.0/0
+DROP       icmp --  203.0.113.0/24       0.0.0.0/0
+ACCEPT     tcp  --  1.1.1.1/32           0.0.0.0/0            tcp dpt:63558
+REJECT     all  --  10.0.0.0/8           0.0.0.0/0
+DROP       udp  --  198.51.100.0/24      0.0.0.0/0            udp dpt:43374
+DROP       icmp --  172.16.0.0/12        0.0.0.0/0
+REJECT     udp  --  8.8.8.8/32           0.0.0.0/0            udp dpt:13056
+ACCEPT     icmp --  10.0.0.0/8           0.0.0.0/0
+DROP       tcp  --  198.51.100.0/24      0.0.0.0/0            tcp dpt:5931
+REJECT     icmp --  192.168.0.0/16       0.0.0.0/0
+DROP       icmp --  0.0.0.0/0            0.0.0.0/0
+DROP       udp  --  1.1.1.1/32           0.0.0.0/0            udp dpt:51953
+REJECT     icmp --  192.168.0.0/16       0.0.0.0/0
+DROP       tcp  --  10.0.0.0/8           0.0.0.0/0            tcp dpt:16063
+ACCEPT     tcp  --  192.168.0.0/16       0.0.0.0/0            tcp dpt:26331
+ACCEPT     icmp --  10.0.0.0/8           0.0.0.0/0
+REJECT     tcp  --  0.0.0.0/0            0.0.0.0/0            tcp dpt:41641
+ACCEPT     icmp --  1.1.1.1/32           0.0.0.0/0
+DROP       all  --  172.16.0.0/12        0.0.0.0/0
+ACCEPT     icmp --  10.0.0.0/8           0.0.0.0/0
+REJECT     udp  --  172.16.0.0/12        0.0.0.0/0            udp dpt:50870
+ACCEPT     udp  --  1.1.1.1/32           0.0.0.0/0            udp dpt:20030
+ACCEPT     icmp --  172.16.0.0/12        0.0.0.0/0
+ACCEPT     udp  --  0.0.0.0/0            0.0.0.0/0            udp dpt:51102
+DROP       udp  --  172.16.0.0/12        0.0.0.0/0            udp dpt:19591
+DROP       udp  --  0.0.0.0/0            0.0.0.0/0            udp dpt:46847
+REJECT     udp  --  8.8.8.8/32           0.0.0.0/0            udp dpt:50973
+ACCEPT     all  --  203.0.113.0/24       0.0.0.0/0
+REJECT     icmp --  198.51.100.0/24      0.0.0.0/0
+REJECT     all  --  0.0.0.0/0            0.0.0.0/0
+DROP       icmp --  172.16.0.0/12        0.0.0.0/0
+DROP       all  --  0.0.0.0/0            0.0.0.0/0
+REJECT     all  --  0.0.0.0/0            0.0.0.0/0

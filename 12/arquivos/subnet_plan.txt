@@ -1,0 +1,22 @@
+
+# Plano de Subnetting - FIAP Corp
+Bloco principal: 192.168.10.0/24
+
+Setor: Engenharia
+Necessidade: 60 hosts
+
+
+Setor: RH
+Necessidade: 30 hosts
+
+
+
+Setor: Financeiro
+Necessidade: 25 hosts
+
+
+
+Setor: TI
+Necessidade: 10 hosts
+
+
