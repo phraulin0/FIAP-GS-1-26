@@ -1,4 +1,4 @@
-# 🧩 Desafio: Barreiras Invisíveis
+# Desafio: Barreiras Invisíveis
 
 ## Informações do Desafio
 
